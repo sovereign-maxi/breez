@@ -1,0 +1,35 @@
+# Elixir
+/_build/
+/deps/
+/*.ez
+
+# Generated
+/cover/
+/doc/
+erl_crash.dump
+*.beam
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.elixir_ls/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Runtime data
+/data/
+/tmp/
+.scratch
+
+# Env
+.env
+*.pem
+*.key
+
+# Generated keys (secrets — deploy via Ansible, not git)
+/keys/
