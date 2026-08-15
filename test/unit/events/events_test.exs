@@ -347,7 +347,7 @@ defmodule Breez.EventsTest do
       ]
 
       for event <- events do
-        # Events should be serializable via Core.Events.Serializer
+        # Every event struct must survive a JSON round-trip.
         map = Map.from_struct(event)
         assert {:ok, _json} = Jason.encode(map)
       end
